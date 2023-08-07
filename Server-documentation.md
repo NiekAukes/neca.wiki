@@ -39,12 +39,8 @@ def message(context, event):
 ```
 the condition is a function that takes a context and an event as arguments and returns a boolean value. if the condition returns `True` the rule will be invoked, otherwise it will be ignored.
 
-<div class="warning">
-    When using custom rulesets, you need to use 
-    <code>@my_ruleset.condition</code> 
-    instead of 
-    <code>@condition</code>
-</div> 
+> [!IMPORTANT]
+> When using custom rulesets, you need to use `@my_ruleset.condition` instead of `@condition`
 
 ## Contexts
 a context is a class that inherits from `neca.Context`. it is used to store data and rules. a context must have a `Ruleset`, if no ruleset is provided, the global ruleset will be used.
@@ -67,15 +63,6 @@ from neca.events import create_context, Ruleset
 my_ruleset = Ruleset()
 ctx = create_context(ruleset=my_ruleset, "MyContext")
 ```
-
-<style>
-    .warning {
-        background-color: #eed20220;
-        padding: 10px;
-        border-radius: 5px;
-    }
-
-</style>
 
 
 # Events
