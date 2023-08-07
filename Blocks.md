@@ -18,7 +18,7 @@ you can also create your own custom blocks. see the [custom blocks](#custom-bloc
 to create a block, you first need to add the necessary imports depending on which block you want to create. These are described in the sections dedicated to each block. In our example, we will create a `line_chart` block.
 ```html
 <head>
-    <script src="/static/lib/linechart.js">
+    <script src="/static/lib/linechart.js"></script>
 </head>
 ```
 
