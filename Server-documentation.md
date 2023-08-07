@@ -39,7 +39,7 @@ def message(context, event):
 ```
 the condition is a function that takes a context and an event as arguments and returns a boolean value. if the condition returns `True` the rule will be invoked, otherwise it will be ignored.
 
-> [!NOTE]
+[!NOTE]
 > When using custom rulesets, you need to use `@my_ruleset.condition` instead of `@condition`
 
 ## Contexts
