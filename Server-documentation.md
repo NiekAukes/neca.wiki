@@ -38,6 +38,8 @@ def message(context, event):
     print(event)
 ```
 the condition is a function that takes a context and an event as arguments and returns a boolean value. if the condition returns `True` the rule will be invoked, otherwise it will be ignored.
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
 
 > [!NOTE]
 > When using custom rulesets, you need to use @my_ruleset.condition instead of @condition
