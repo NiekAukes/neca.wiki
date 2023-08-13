@@ -2,6 +2,7 @@
 - [Home](home)
 - [The Event System](The-Event-System)
 - [Contexts & Rulesets](Contexts-&-Rulesets)
+- [Connectors](Connectors)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
 - [blocks](blocks)
     - [Log](log)
