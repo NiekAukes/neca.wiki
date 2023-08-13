@@ -7,7 +7,7 @@ We recommend you to read the [README](/NiekAukes/eca2) first. Then after that, t
 
 # Pages
 - [Home](home.md)
-- [Event System](event_system.md)
+- [Event System](the-event-system)
 - [Contexts & Rulesets](contexts_and_rulesets.md)
 - [Extending your web server with Flask](server.md)
 
