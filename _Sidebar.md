@@ -8,7 +8,7 @@
 ## Blocks
 - [log](log.md)
 - [form](form.md)
-- [linearchart](linear_chart.md)
-- [linechart](line_chart.md)
-- [barchart](bar_chart.md)
-- [piechart](pie_chart.md)
+- [linear chart](linear_chart.md)
+- [line chart](line_chart.md)
+- [bar chart](bar_chart.md)
+- [pie chart](pie_chart.md)
