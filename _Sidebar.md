@@ -1,7 +1,7 @@
 ## NECA Wiki
 - [Home](home)
 - [The Event System](The-Event-System)
-- [Contexts & Rulesets](contexts_and_rulesets.md)
+- [Contexts & Rulesets](Contexts-&-Rules)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
 - [blocks](blocks)
     - [Log](log)
