@@ -116,5 +116,5 @@ emit("barchart", {
 
 
 ### Result
-![output](../img/barchart.png)
-![update](../img/barchart_update.png)
+![barchart](https://github.com/NiekAukes/eca2/assets/46373454/aa070717-833c-4730-b455-7b94761c5bc0)
+![barchart_update](https://github.com/NiekAukes/eca2/assets/46373454/a5fc5d51-447c-4211-bd87-cee1d85dbbbf)
