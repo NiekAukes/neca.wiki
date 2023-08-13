@@ -3,12 +3,13 @@ in this section we will discuss about blocks and how to use them in your project
 
 ## Types of blocks
 currently, there are 6 types of blocks:
-- `log`, displays a logger
-- `form`, displays a form for the user to fill
-- `line_chart`, displays an x-y line chart
-- `bar_chart`, displays a bar chart
-- `pie_chart`, displays a pie chart
-- `rolling_chart`, displays a rolling chart
+- [log](log), displays a logger
+- [form](form), displays a form for the user to fill
+- [linearchart](linear_chart), displays a linear x-y line chart
+- [linechart](line_chart), displays a categorical line chart
+- [barchart](bar_chart), displays a bar chart
+- [piechart](pie_chart), displays a pie chart
+
 
 each block has its own properties and methods. see their respective sections for more information.
 
@@ -18,7 +19,7 @@ you can also create your own custom blocks. see the [custom blocks](#custom-bloc
 to create a block, you first need to add the necessary imports depending on which block you want to create. These are described in the sections dedicated to each block. In our example, we will create a `line_chart` block.
 ```html
 <head>
-    <script src="/static/lib/linechart.js"></script>
+    <script src="/static/lib/linechart.js">
 </head>
 ```
 
