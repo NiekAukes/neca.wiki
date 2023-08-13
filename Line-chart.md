@@ -106,5 +106,5 @@ emit("linechart", {
 
 
 ### Result
-![output](../img/linechart.png)
-![update](../img/linechart_update.png)
+![linechart](https://github.com/NiekAukes/eca2/assets/46373454/171d889b-3d62-49b0-a804-30dee0175499)
+![linechart_update](https://github.com/NiekAukes/eca2/assets/46373454/4820b947-a70c-4df1-9c55-4d86964bab45)
