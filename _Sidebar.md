@@ -1,5 +1,5 @@
 ## NECA Wiki
-- [Home](/)
+- [Home](home)
 - [Event System](event_system.md)
 - [Contexts & Rulesets](contexts_and_rulesets.md)
 - [Extending your web server with Flask](server.md)
