@@ -59,4 +59,4 @@ This example is also available as a demo
 ```
 
 ### Result
-![form](../img/form.png)
+![form](https://github.com/NiekAukes/eca2/assets/46373454/6d8b3491-31f9-4584-bd60-7fea5660ae49)
