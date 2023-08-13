@@ -110,4 +110,4 @@ emit('chart', {
 ```
 
 ### Output
-![output](../img/linearchart.png)
+![linearchart](https://github.com/NiekAukes/eca2/assets/46373454/a7b9e7a2-2bba-43a0-8103-323ca3944bfd)
