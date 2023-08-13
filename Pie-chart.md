@@ -111,5 +111,5 @@ emit("piechart", {
 
 
 ### Result
-![output](../img/piechart.png)
-![update](../img/piechart_update.png)
+![piechart](https://github.com/NiekAukes/eca2/assets/46373454/cb9c3d6d-4800-42e0-ab94-3e87cfe3f1f9)
+![piechart_update](https://github.com/NiekAukes/eca2/assets/46373454/b4215c4a-1fe1-414b-8a10-56cb79d649da)
