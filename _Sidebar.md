@@ -9,4 +9,4 @@
     - [Linear chart](linear-chart)
     - [Line chart](line-chart)
     - [Bar chart](bar-chart)
-    - [Pie chart](pie_chart.md)
+    - [Pie chart](pie-chart)
