@@ -67,4 +67,4 @@ def my_event_handler(context, data):
     print("my_event was sent!")
     print("context data:", context["my_data"])
 ```
-To learn more about contexts, check out the [contexts documentation](context_rulesets.md).
+To learn more about contexts, check out the [contexts documentation](context-&-rulesets).
