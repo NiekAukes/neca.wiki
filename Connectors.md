@@ -10,7 +10,7 @@ from neca.connectors import connect_datastream
 
 this function has the following arguments:
 - `host`: the hostname to connect to (example.com)
-- `port`: the port to connect to (probably 25565)
+- `port`: the port to connect to
 - `fire`: the fire function to call when an event is received (usually `fire_global`)
 
 upon calling this function, it will connect to the datastream and forward any events to the fire function.
