@@ -95,12 +95,12 @@ This example is also available as a demo
 ```
 emit("linechart", {
     "action": "set",
-    "value": ["Red", 10]
+    "value": ["Sunday", 10]
 })
 
 emit("linechart", {
     "action": "add",
-    "value": ["Blue", 20]
+    "value": ["Monday", 20]
 })
 ```
 
