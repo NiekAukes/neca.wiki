@@ -1,3 +1,4 @@
+# Tutorial 2: Creating your first Block
 in this tutorial, we will create a simple rolling graph that displays a moving sine wave. we will use the `emit()` function to keep the graph updated.
 
 ## Learning goals
