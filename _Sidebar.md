@@ -13,5 +13,5 @@
     - [Pie chart](pie-chart)
 
 ## Tutorials
-- [Tutorial 1 - the Event System](Tutorial-1-The-Event-System)
-- [Tutorial 2 - creating your first block](Tutorial-1-The-Event-System)
+- [Tutorial 1 - the Event System](Tutorial-1:-The-Event-System)
+- [Tutorial 2 - creating your first block](Tutorial-2:-The-Event-System)
