@@ -1,3 +1,5 @@
+This tutorial has associated files, you can instantiate them via the NECA commandline
+
 # Tutorial 2: Creating your first Block
 in this tutorial, we will create a simple rolling graph that displays a moving sine wave. we will use the `emit()` function to keep the graph updated.
 
