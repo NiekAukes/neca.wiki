@@ -11,6 +11,7 @@
     - [Line chart](line-chart)
     - [Bar chart](bar-chart)
     - [Pie chart](pie-chart)
+    - [Tweets](tweets)
 
 ## Tutorials
 - [Tutorial 1 - the Event System](Tutorial-1)
