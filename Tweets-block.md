@@ -1,4 +1,3 @@
-# Tweets block
 ## Description
 This block is used to display a list of tweets. It can display a tweet based on a tweet object given by the emit function. 
 
