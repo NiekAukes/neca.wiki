@@ -10,6 +10,7 @@ We recommend you to read the [README](/NiekAukes/eca2) first. Then after that, t
 - [The Event System](The-Event-System)
 - [Contexts & Rulesets](Contexts-&-Rulesets)
 - [Connectors](Connectors)
+- [Loading local data](Generators)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
 - [blocks](blocks)
     - [Log](log)
