@@ -18,7 +18,7 @@ this function has the following parameters:
 - `context` (Context, optional): The context in which to emit the events. If None, events are not emitted.
 - `limit` (int, optional): The maximum number of tweets to emit. If None, all tweets from the file are emitted.
 - `generator` (Callable[[str], Generator], optional): The generator function used to read and parse data from the file. Default is `'tweet_generator'`.
-- timestamp_signature (Tuple[str,str], optional): The signature of the timestamp field (name, format) in the data file. Default is `('created_at', '%a %b %d %H:%M:%S %z %Y')`.
+- `timestamp_signature` (Tuple[str,str], optional): The signature of the timestamp field (name, format) in the data file. Default is `('created_at', '%a %b %d %H:%M:%S %z %Y')`.
 
 ### print_object()
 The `print_object()` function is used to print an object in human-readable format to the console. This is useful for debugging. 
