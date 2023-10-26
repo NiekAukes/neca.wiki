@@ -3,7 +3,7 @@
 - [The Event System](The-Event-System)
 - [Contexts & Rulesets](Contexts-&-Rulesets)
 - [Connectors](Connectors)
-- [Loading local data](Generators)
+- [Generators](Generators)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
 - [blocks](blocks)
     - [Log](log)
