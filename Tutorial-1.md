@@ -85,6 +85,7 @@ the event system used by NECA can be leveraged to create asynchronous loops. cre
 ```python
 @event("init")
 def init():
+    fire_global("my_event", None)
 
 @event("my_event")
 def my_event_handler(context, data):
