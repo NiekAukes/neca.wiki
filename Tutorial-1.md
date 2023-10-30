@@ -27,7 +27,7 @@ in main.py, create an event handler for the `'init'` event. make it print `"hell
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     print("hello world")
 ```
 </details>
