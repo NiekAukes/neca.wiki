@@ -165,3 +165,4 @@ def sine(context, data):
     })
     fire_global("sinewave", x+0.1, delay=0.1)
 ```
+</details>
