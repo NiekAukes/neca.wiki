@@ -36,7 +36,7 @@ create a new `<div>` element with inside it a `<canvas>` element. give the `<can
 create a new `line_chart` block with the id you gave the `<canvas>` element.
 
 ```js
-let my_chart_handler = line_chart("my_chart");
+let my_chart_handler = linechart("my_chart");
 ```
 
 </details>
@@ -49,7 +49,7 @@ let my_chart_handler = line_chart("my_chart");
     <canvas id="my_chart"></canvas>
 </div>
 <script>
-    var my_chart_handler = line_chart("my_chart");
+    var my_chart_handler = linechart("my_chart");
 </script>
 ```
 </details>
@@ -58,7 +58,7 @@ let my_chart_handler = line_chart("my_chart");
 to connect blocks to your python code, you need to use the `connect_block()` function. This function takes 2 arguments, first the block itself, and second the key that will be used to identify the data that is sent to the block. the key can be any string, but it is recommended to use a descriptive name. for example, if you are sending data about the temperature, you could use `temperature` as the key.
 ```html
 <script>
-    let my_chart_handler = line_chart("my_chart");
+    let my_chart_handler = linechart("my_chart");
     connect_block(my_chart_handler, "temperature");
 </script>
 ```
@@ -72,7 +72,7 @@ connect the line_chart block to your python code using the `connect_block()` fun
     
 ```html
 <script>
-    let my_chart_handler = line_chart("my_chart");
+    let my_chart_handler = linechart("my_chart");
     connect_block(my_chart_handler, "sine");
 </script>
 ```
