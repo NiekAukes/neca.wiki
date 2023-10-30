@@ -152,7 +152,7 @@ def sine(context, data):
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("sinewave", 0)
 
 @event("sinewave")
