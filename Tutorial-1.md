@@ -59,7 +59,7 @@ amend the init event handler to trigger the event
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("my_event", "hello world")
 ```
 
@@ -70,7 +70,7 @@ def init():
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("my_event", "hello world")
 
 @event("my_event")
@@ -84,7 +84,7 @@ the event system used by NECA can be leveraged to create asynchronous loops. cre
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("my_event", None)
 
 @event("my_event")
@@ -99,7 +99,7 @@ instead, you can recursively call the event handler using `fire_global()`.
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("my_event", 0)
 
 @event("my_event")
@@ -138,7 +138,7 @@ trigger the events in the init event handler
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("even", 0)
     fire_global("odd", 0, delay=1)
 ```
@@ -149,7 +149,7 @@ def init():
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("even", 0)
     fire_global("odd", 0, delay=1)
 
@@ -171,7 +171,7 @@ this solution only uses one infinite loop, but alternates between two event hand
 
 ```python
 @event("init")
-def init():
+def init(context, data):
     fire_global("even", 0)
 
 @event("even")
