@@ -47,7 +47,7 @@ This example is also available as a demo
 ```html
 <div id="tweets"></div>
 <script>
-    var tweets = tweets_block('tweets');
+    var tweets = tweets('tweets');
     connect_block(tweets, 'tweet_stream');
 </script>
 ```
