@@ -58,5 +58,14 @@ This example is also available as a demo
 </form>
 ```
 
+```py
+@app.route("/api/form", methods=["POST"])
+def form():
+    data = request.json
+    fire_global("form_event", data)
+    return "ok", 200
+```
+
+
 ### Result
 ![form](https://github.com/NiekAukes/eca2/assets/46373454/6d8b3491-31f9-4584-bd60-7fea5660ae49)
