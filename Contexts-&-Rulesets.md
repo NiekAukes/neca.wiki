@@ -44,5 +44,5 @@ You can add your own ruleset to a context by passing it to the `ruleset` argumen
 from neca.events import create_context, Ruleset
 
 my_ruleset = Ruleset()
-ctx = create_context(ruleset=my_ruleset, "MyContext")
+ctx = create_context("MyContext", ruleset=my_ruleset)
 ```
