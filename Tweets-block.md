@@ -14,7 +14,7 @@ This block requires the following libraries:
 ## Configuration
 ```js
 {
-    max_tweets: n,
+    tweetLimit: n,
 }
 ```
 
@@ -47,7 +47,7 @@ This example is also available as a demo
 ```html
 <div id="tweets"></div>
 <script>
-    var tweet_block = tweets('tweets', {max_tweets: 10});
+    var tweet_block = tweets('tweets', {tweetLimit: 10});
     connect_block(tweet_block, 'tweet_stream');
 </script>
 ```
