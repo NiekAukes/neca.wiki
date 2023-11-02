@@ -56,6 +56,10 @@ This example is also available as a demo
 
     <input type="submit" value="Submit">
 </form>
+
+<script>
+    form("myForm", {target: "/api/form", callback: function(){}});
+</script> 
 ```
 
 ```py
