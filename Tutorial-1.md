@@ -156,12 +156,12 @@ def init(context, data):
 @event("odd")
 def odd(context, data):
     print("Odd")
-    fire_global("odd", data + 1, delay=1)
+    fire_global("odd", data + 1, delay=2)
 
 @event("even")
 def even(context, data):
     print("Even")
-    fire_global("even", data + 1, delay=1)
+    fire_global("even", data + 1, delay=2)
 ```
 </details>
 
