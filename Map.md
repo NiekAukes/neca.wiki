@@ -2,6 +2,8 @@
 This block displays an interactive map. It can display markers, lines, and polygons on the map. These entities can be added, updated, and removed using the emit function or the javascript functions exposed by the block.
 
 We use the open-source Leaflet library to display the map. It is widely used and well-documented. You can find more information about leaflet [here](https://leafletjs.com/).
+![image](https://github.com/user-attachments/assets/89be9467-60f6-4d42-a68b-bc74a7d4746d)
+
 
 ## Requirements
 This block requires the following libraries:
