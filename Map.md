@@ -39,6 +39,7 @@ Unlike other blocks, the map block exposes functions that can be called from jav
 
 - `drawCircle(coordinates, radius, options)`: draws a circle on the map at the given coordinates with the given radius.
     - `coordinates`: [latitude, longitude]
+    - `radius`: the radius of the circle in meters
     - `options`: [see options here](https://leafletjs.com/reference.html#circle)
 
 - `addEntity(name, entity)`: adds an entity to the registry, such that the server can interact with it. The entity is identified by the given name.
