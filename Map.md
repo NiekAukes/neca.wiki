@@ -1,5 +1,6 @@
-## Description
 ![image](https://github.com/user-attachments/assets/89be9467-60f6-4d42-a68b-bc74a7d4746d)
+
+## Description
 
 This block displays an interactive map. It can display markers, lines, and polygons on the map. These entities can be added, updated, and removed using the emit function or the javascript functions exposed by the block.
 
