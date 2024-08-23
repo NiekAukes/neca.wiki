@@ -12,6 +12,7 @@
     - [Line chart](line-chart)
     - [Bar chart](bar-chart)
     - [Pie chart](pie-chart)
+    - [Map](Map)
     - [Tweets](Tweets-block)
 
 ## Tutorials

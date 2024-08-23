@@ -19,6 +19,7 @@ We recommend you to read the [README](/NiekAukes/eca2) first. Then after that, t
     - [Line chart](line-chart)
     - [Bar chart](bar-chart)
     - [Pie chart](pie-chart)
+    - [Map](Map)
     - [Tweets](Tweets-block)
 
 
