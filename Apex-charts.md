@@ -22,7 +22,7 @@ see [ApexCharts documentation](https://apexcharts.com/docs/) for full configurat
     "newSeries": [
         {
             "name": "series_name",
-            "data": [[x1, y1], [x2, y2], ...]
+            "data": [x, y, z, ...]
         },
         ...
     ],
@@ -37,8 +37,8 @@ The `updateSeries` action updates the data for the entire chart. This action is 
     "action": "updateOptions",
     "newOptions": {
         "options": {...},
-        "redrawPaths": false # optional
-        "animate": true # optional
+        "redrawPaths": false, # optional
+        "animate": true, # optional
         "updateSyncedCharts": true # optional
     }
 }
