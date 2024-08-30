@@ -27,7 +27,6 @@ This block requires the following libraries:
 ```python
 {
     "action": "set",
-    "series": "series_name", # optional
     "value": [category, value]
 }
 ```
@@ -38,7 +37,6 @@ sets the value for a specific category. If no series is specified, the data will
 ```python
 {
     "action": "add",
-    "series": "series_name", # optional
     "value": [category, value]
 }
 ```
@@ -48,12 +46,29 @@ Adds the value to the current value for a specific category. If no series is spe
 ### reset
 ```python
 {
-    "action": "reset",
-    "series": "series_name" # optional
+    "action": "reset"
 }
 ```
 
 Resets the data for the specified series to the initial value specified in the data config (if given). If no series is specified, the data will be reset for all series.
+
+### data
+```python
+{
+    "action": "data",
+    "value": ... # same as the data config
+}
+```
+Sets the entire data for the chart. This will replace the current data.
+
+### remove
+```python
+{
+    "action": "remove",
+    "category": "category_name" 
+}
+```
+Removes the specified category from the specified series. If no series is specified, the category will be removed from the first series.
 
 ## Example
 This example is also available as a demo
