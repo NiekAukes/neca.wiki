@@ -31,7 +31,7 @@ This block requires the following libraries:
 }
 ```
 
-sets the value for a specific category. If no series is specified, the data will be set for the first series.
+sets the value for a specific category.
 
 ### add
 ```python
@@ -41,7 +41,7 @@ sets the value for a specific category. If no series is specified, the data will
 }
 ```
 
-Adds the value to the current value for a specific category. If no series is specified, the data will be added for the first series.
+Adds the value to the current value for a specific category. 
 
 ### reset
 ```python
@@ -50,7 +50,7 @@ Adds the value to the current value for a specific category. If no series is spe
 }
 ```
 
-Resets the data for the specified series to the initial value specified in the data config (if given). If no series is specified, the data will be reset for all series.
+Resets the data for the specified series to the initial value specified in the data config (if given). 
 
 ### data
 ```python
@@ -68,7 +68,7 @@ Sets the entire data for the chart. This will replace the current data.
     "category": "category_name" 
 }
 ```
-Removes the specified category from the specified series. If no series is specified, the category will be removed from the first series.
+Removes the specified category from the data.
 
 ## Example
 This example is also available as a demo

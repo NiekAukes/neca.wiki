@@ -1,5 +1,5 @@
 ## Description
-This block displays a linear line chart (or scatter plot) of the data it receives. It is useful for displaying data over time, or other linear data.
+This block displays a linear line chart (or scatter plot) of the data it receives. It is useful for displaying data over time, 
 or any other data that can be represented as a line chart.
 
 ## Requirements
@@ -45,7 +45,7 @@ Sets the data for the specified series. If no series is specified, the data will
 {
     "action": "add",
     "series": "series_name", # optional
-    "value": [x1, y1]
+    "value": [x, y]
 }
 ```
 
@@ -55,11 +55,19 @@ Adds a data point to the specified series. If no series is specified, the data w
 ```python
 {
     "action": "reset",
-    "series": "series_name" # optional
 }
 ```
 
-Resets the data for the specified series to the initial value specified in the data config (if given). If no series is specified, the data will be reset for all series.
+Resets the data for the specified series to the initial value specified in the data config (if given).
+
+### data
+```python
+{
+    "action": "data",
+    "value": ... # same as the data config
+}
+```
+Sets the entire data for the chart. This will replace the current data.
 
 ## Example
 This example is also available as a demo
