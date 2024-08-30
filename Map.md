@@ -31,7 +31,7 @@ This block requires the following libraries:
 
 ## Functions
 Unlike other blocks, the map block exposes functions that can be called from javascript. These functions are:
-- `addEventListeners(eventName, callback)`: adds an event listener to the map. The callback function is called when the event with the given name is emitted. see the possible events [here](https://leafletjs.com/reference.html#map-event)
+- `addEventListener(eventName, callback)`: adds an event listener to the map. The callback function is called when the event with the given name is emitted. see the possible events [here](https://leafletjs.com/reference.html#map-event)
 
 - `drawMarker(coordinates, options)`: draws a marker on the map at the given coordinates.
     - `coordinates`: [latitude, longitude]
