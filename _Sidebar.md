@@ -14,6 +14,7 @@
     - [Pie chart](pie-chart)
     - [Map](Map)
     - [Tweets](Tweets-block)
+    - [Apex charts](Apex-charts)
 
 ## Tutorials
 - [Tutorial 1 - the Event System](Tutorial-1)

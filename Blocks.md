@@ -2,13 +2,16 @@
 in this section we will discuss about blocks and how to use them in your project. blocks are used to create a dynamic user interface for your project. they can be used to display data, receive input from the user or the server. 
 
 ## Types of blocks
-currently, there are 6 types of blocks:
+currently, there are 9 types of blocks:
 - [log](log), displays a logger
 - [form](form), displays a form for the user to fill
-- [linearchart](linear_chart), displays a linear x-y line chart
-- [linechart](line_chart), displays a categorical line chart
-- [barchart](bar_chart), displays a bar chart
-- [piechart](pie_chart), displays a pie chart
+- [linearchart](linear-chart), displays a linear x-y line chart
+- [linechart](line=chart), displays a categorical line chart
+- [barchart](bar-chart), displays a bar chart
+- [piechart](pie-chart), displays a pie chart
+- [map](map), displays an interactive map of the world
+- [tweets](tweets-block), displays a tweet feed
+- [apex chart](apex-charts), displays a chart using the apexcharts library
 
 
 each block has its own properties and methods. see their respective sections for more information.

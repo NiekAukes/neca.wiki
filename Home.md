@@ -21,6 +21,7 @@ We recommend you to read the [README](/NiekAukes/eca2) first. Then after that, t
     - [Pie chart](pie-chart)
     - [Map](Map)
     - [Tweets](Tweets-block)
+    - [Apex chart](Apex-charts)
 
 
 ## Tutorials
