@@ -20,8 +20,10 @@ def my_event_handler(context, data):
 ### automatically firing events
 in NECA there are 3 events that fire automatically from the framework:
 - `init`: fires when the server is ready
-- `connect`: fires when a client connects to the server, provides the session id of the client
-- `disconnect`: fires when a client disconnects to the server, provides the session id of the client
+- `connect`: fires when a client connects to the server
+- `disconnect`: fires when a client disconnects to the server
+
+the `connect` and `disconnect` events pass the session id of the client as data
 
 ## Sending an event
 To send an event, you can use the `fire_global` function. This function takes the event name and the data as arguments. The data can be any object. The event handler will receive this data as an argument.
