@@ -10,7 +10,7 @@ in this tutorial, we will create a simple rolling graph that displays a moving s
 - Learn about the `emit()` function
 
 ## Pages
-In neca, your main HTML page is located in `templates/index.html`. this is the page that will be displayed when you run your project and view http://localhost:5000. You can also add more pages, see the wiki entry on [pages](https://github.com/NiekAukes/eca2/wiki/Server-documentation#extending-your-web-server-with-flask)
+In neca, your main HTML page is located in `templates/index.html`. this is the page that will be displayed when you run your project and view http://localhost:3000. You can also add more pages, see the wiki entry on [pages](https://github.com/NiekAukes/eca2/wiki/Server-documentation#extending-your-web-server-with-flask)
 
 ## Blocks
 NECA uses blocks to display graphs and other visuals on your web page. There are multiple Block types available, all with their own .js file in the `static/lib` folder. Each block type has its own set of parameters, which can be found in the wiki entry on [blocks](https://github.com/NiekAukes/eca2/wiki/Blocks).
