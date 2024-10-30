@@ -21,11 +21,9 @@ This block requires the following libraries:
 ```js
 {
     target: some_URL,
-    callback: some_function,
 }
 ```
 - `target`: the URL to send the form data to, like `/api/some_endpoint`
-- `callback`: an additional function to call when the form is submitted
 
 ## Actions
 the form object does not take in any actions
