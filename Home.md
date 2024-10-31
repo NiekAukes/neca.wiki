@@ -12,7 +12,7 @@ We recommend you to read the [README](/NiekAukes/eca2) first. Then after that, t
 - [Connectors](Connectors)
 - [Generators](Generators)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
-- [blocks](blocks)
+- [Blocks](blocks)
     - [Log](log)
     - [Form](form)
     - [Linear chart](linear-chart)
