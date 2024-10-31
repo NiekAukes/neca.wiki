@@ -5,7 +5,7 @@
 - [Connectors](Connectors)
 - [Generators](Generators)
 - [Extending your web server with Flask](Extending-your-web-server-with-Flask)
-- [blocks](blocks)
+- [Blocks](blocks)
     - [Log](log)
     - [Form](form)
     - [Linear chart](linear-chart)
