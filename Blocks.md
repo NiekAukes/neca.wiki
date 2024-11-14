@@ -101,3 +101,4 @@ function myFunction(data) {
 }
 connect_block(myFunction, "yourEventName");
 ```
+This can be useful when you want to only update a counter, or some other simple data structure on the frontend.
