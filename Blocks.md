@@ -50,10 +50,10 @@ emit('wins', {'action': 'add', 'value': [10,10]})
 ```
 
 ## Configuring a block
-you can configure a block by passing a config object to the block constructor. this object contains the configuration options for the block. see the sections dedicated to each block for more information about the configuration options.
+You can configure a block by passing a config object to the block constructor. See the sections dedicated to each block for more information about the configuration options.
 
 ## Custom blocks
-to add a custom block, duplicate the `static/lib/new_block.js` file and rename it to the name of your block. Also rename the function inside the file to the name of your block. the content of the file should look like this:
+To add a custom block, duplicate the `static/lib/new_block.js` file and rename it to the name of your block. Make sure to also rename the function inside the file to the name of your block. The content of the file should look something like this:
 ```js
 function your_block_name(id, config = {}) {
     const element = document.getElementById(id);
@@ -78,17 +78,26 @@ const element = document.getElementById(id);
 construct your block here
 */
 ```
-this is where you construct your block. you can use the `element` variable to access the DOM element of the block. use this to add sub-elements to the block, such as buttons, text, styles, etc.
+This is where you construct your block. You can use the `element` variable to access the DOM element of the block. Use this to add sub-elements to the block, such as buttons, text, styles, etc.
 
-the second section of the function is the event handler
+The second section of the function is the event handler
 ```js
 function onEvent(data) {
     // handle data events given by the server part of your application
 }
 ```
-this function is called when the server sends data to the block. you can use this function to update the block with the new data.
+This function is called when the server sends data to the block. You can use this function to update the block with the new data.
 
-finally, you need to return the event handler function of the block, with which you can connect the block to a key.
+Finally, you need to return the event handler function of the block, with which you can connect the block to a key.
 ```js
 return onEvent; // do not change this
+```
+
+## Functions as blocks
+Besides passing blocks into the `connect_block` function, you can also pass in a function, which gets called when the event name you specified (in this case "yourEventName" is triggered:
+```js
+function myFunction(data) {
+    console.log("myFunction received data: ", data);
+}
+connect_block(myFunction, "yourEventName");
 ```
